@@ -74,6 +74,43 @@ I like to keep things simple, write clean code, and learn by doing.
 
 </p>
 
+## 🚀 Featured Projects
+
+### 🔹 Github Issue Tracker
+💻 A web application for tracking issues, managing bug reports, and organizing tasks efficiently.  
+⚙️ Built with modern JavaScript and frontend technologies to simulate real-world project management workflows.  
+🔗 https://github.com/Asma-Munni/Github-Issue-Tracker  
+
+---
+
+### 🔹 Project 2
+💻 Description of your project (e.g., React app / CRUD / UI design)  
+🔗 https://github.com/Asma-Munni/Job-Application-Tracker 
+
+---
+
+### 🔹 Project 3
+💻 Description of your project  
+🔗 https://github.com/Asma-Munni/DigiTools-Products-React
+
+---
+
+### 🔹 Project 4
+💻 Description of your project  
+🔗 https://github.com/Asma-Munni/Form-validation-project
+
+---
+
+### 🔹 Project 5
+💻 Description of your project  
+🔗 https://github.com/Asma-Munni/tailwind-react-pricing-options
+
+---
+
+### 🔹 Project 6
+💻 Description of your project  
+🔗 https://github.com/Asma-Munni/Weather-app
+
 ---
 
 ✨ *Still learning, still building, and improving every day.*
