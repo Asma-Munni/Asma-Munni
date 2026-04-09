@@ -1,3 +1,5 @@
+![Asma Munni](https://github.com/user-attachments/assets/3ab84134-b502-4ac3-9033-b68947b3d134)
+
 <h1 align="center">Hi 👋, I'm Asma Munni</h1>
 
 <p align="center">
@@ -114,4 +116,4 @@ I like to keep things simple, write clean code, and learn by doing.
 ---
 
 ✨ *Still learning, still building, and improving every day.*
-![Asma Munni](https://github.com/user-attachments/assets/3ab84134-b502-4ac3-9033-b68947b3d134)
+
